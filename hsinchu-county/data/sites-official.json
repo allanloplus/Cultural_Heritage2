@@ -323,6 +323,25 @@
   "ownership": "私有"
  },
  {
+  "id": "hukou-chezhansushequn",
+  "name": "湖口車站宿舍群",
+  "category": "聚落建築群",
+  "level": "聚落建築群",
+  "town": "湖口鄉",
+  "types": [
+   "近代宿舍"
+  ],
+  "announced": "2026-11-26",
+  "address": "湖口鄉中山路二段湖口火車站前日式宿舍群",
+  "lat": 24.90165,
+  "lng": 121.04325,
+  "open": "待修復中，暫不開放",
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/groupsOfBuildings/20261012000001",
+  "caseId": "20261012000001",
+  "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2026-12-01/ec9d48a0-e517-4672-a1d7-07648efe2c3a/LINE_ALBUM_2026119湖口現勘_261201_1.jpg",
+  "ownership": "不明"
+ },
+ {
   "id": "xinpu-shangfangliaoliu",
   "name": "新埔上枋寮劉宅",
   "category": "縣定古蹟",
@@ -506,7 +525,7 @@
   "address": "新埔鎮照門里9鄰26號",
   "lat": 24.84701888089781,
   "lng": 121.11553068825332,
-  "open": "星期一至星期日 08:00-12:00、13:00-16:00",
+  "open": "待修復中，暫不開放",
   "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20180625000001",
   "caseId": "20180625000001",
   "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2018-06-25/409545b0-9df5-4ac2-98b8-11c3d84eacd6/DSC_0202.jpg",
