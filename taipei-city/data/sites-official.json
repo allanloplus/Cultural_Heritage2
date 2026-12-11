@@ -10622,6 +10622,25 @@
   "ownership": "公有"
  },
  {
+  "id": "daan-qingtianjiexiang9",
+  "name": "青田街11巷3號",
+  "category": "歷史建築",
+  "level": "",
+  "town": "大安區",
+  "types": [
+   "宅第"
+  ],
+  "announced": "2026-11-12",
+  "address": "大安區青田街11巷3號",
+  "lat": 25.0271189,
+  "lng": 121.532379,
+  "open": null,
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20261124000001",
+  "caseId": "20261124000001",
+  "officialImg": "https://data.boch.gov.tw/upload/sync/b2724154-bf31-4323-b2a0-0ea61a8387b7/照片1.jpg",
+  "ownership": "公有"
+ },
+ {
   "id": "songshan-shichang",
   "name": "松山市場",
   "category": "市定古蹟",

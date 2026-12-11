@@ -266,6 +266,25 @@
   "ownership": "公有"
  },
  {
+  "id": "taoyuan-yangshijiamiao",
+  "name": "桃園楊氏家廟",
+  "category": "歷史建築",
+  "level": "",
+  "town": "桃園區",
+  "types": [
+   "祠堂"
+  ],
+  "announced": "2026-08-28",
+  "address": "桃園區新民街30、32、34號",
+  "lat": 24.99438,
+  "lng": 121.31196,
+  "open": null,
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20261123000001",
+  "caseId": "20261123000001",
+  "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2026-11-23/c244d6ad-d16f-4a3e-897a-c2d8958adcbb/圖片1.jpg",
+  "ownership": "不明"
+ },
+ {
   "id": "guishan-shoushanyanguanyin",
   "name": "壽山巖觀音寺",
   "category": "市定古蹟",
@@ -833,6 +852,25 @@
   "caseId": "20190430000001",
   "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2025-10-20/46d2da7d-7081-455a-9463-784f1add41a2/DJI_20251008155556_0061_D.jpg",
   "ownership": "公有"
+ },
+ {
+  "id": "xinwu-xiamaiwu",
+  "name": "新屋下麥屋",
+  "category": "歷史建築",
+  "level": "",
+  "town": "新屋區",
+  "types": [
+   "宅第"
+  ],
+  "announced": "2026-08-17",
+  "address": "新屋區頭洲里快速6段346巷65號",
+  "lat": 24.958210496583575,
+  "lng": 121.14957753342836,
+  "open": null,
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20261208000001",
+  "caseId": "20261208000001",
+  "officialImg": "https://data.boch.gov.tw/upload/representImageFile/2026-12-08/0d0b9145-bc30-4327-b2a0-2fb2d8b031f6/照片1.png",
+  "ownership": "私有"
  },
  {
   "id": "yangmei-quanshuiwojiangxia",
