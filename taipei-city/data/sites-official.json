@@ -2290,8 +2290,8 @@
   ],
   "announced": "2006-07-18",
   "address": "中山區臺北市中山區北安路271號",
-  "lat": 25.078234,
-  "lng": 121.536683,
+  "lat": 25.079128,
+  "lng": 121.535213,
   "open": null,
   "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20191221000001",
   "caseId": "20191221000001",
@@ -5649,6 +5649,25 @@
   "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20070920000001",
   "caseId": "20070920000001",
   "officialImg": "https://data.boch.gov.tw/upload/sync/69adcf2b-0c82-4648-a369-fdba3fc3fb78/代表圖像_黑美人大酒家_20220726.jpeg",
+  "ownership": "私有"
+ },
+ {
+  "id": "datong-changanxiluhao",
+  "name": "長安西路231號",
+  "category": "市定古蹟",
+  "level": "直轄市定古蹟",
+  "town": "大同區",
+  "types": [
+   "商店"
+  ],
+  "announced": "2026-12-18",
+  "address": "大同區長安西路231號",
+  "lat": 25.052088,
+  "lng": 121.512227,
+  "open": "",
+  "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20261218000001",
+  "caseId": "20261218000001",
+  "officialImg": "https://data.boch.gov.tw/upload/sync/b8e9420f-e4f6-4fd6-879c-4fca0bccd427/00.jpg",
   "ownership": "私有"
  },
  {
